@@ -1,4 +1,6 @@
-Returns a list of institutions.
+Returns a list of institutions matching a search term. 
+
+**Note**: To get all available institutions use http://sweetgum.nybg.org/science/api/v1/institutions
 
 ## Resource URL
 
