@@ -1,4 +1,4 @@
-Returns a list of staff members matching a search term.
+Returns a list of staff matching a search term.
 
 **Note**: To get all available staff use http://sweetgum.nybg.org/science/api/v1/staff
 
