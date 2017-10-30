@@ -21,7 +21,6 @@ dateModified | string | optional |  Date of the last modification of the record.
 download| string | optional |  Download as CSV File (value: "yes")
 
 ## Sample Request
-### GET
 
 http://sweetgum.nybg.org/science/api/v1/institutions/search?code=ala
 
