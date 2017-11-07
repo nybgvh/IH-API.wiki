@@ -17,20 +17,20 @@ Returns a list of staff matching a search term.
 
 ### Parameters
 
-Name | Data Type | Required/Optional | Description
---- | --- | --- | ---
-firstName | string | optional | Search staff by first Name (e.g. "john")
-lastName | string | optional | Search staff by last Name (e.g. "miller")
-specialities | string | optional | Search staff by research pursuits (e.g. "algae")
-correspondent | string | optional | Search correspondents (values: "yes", "no")
-city | string | optional | Search staff by city (e.g. "las vegas")
-state | string | optional | Search staff by state (e.g. "texas")
-country | string | optional | Search staff by country (e.g. "brazil")
-code | string | optional |  Search staff by institution code (e.g. "ny")
-sort | string | optional |  Sort results (values: "firstName", "lastName")
-limit | number | optional |  Specify the number of records to return (e.g. 10)
-dateModified | string | optional |  Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
-download| string | optional |  Download as CSV File (value: "yes")
+Name | Data Type | Description
+--- | --- | ---
+firstName | string | Search staff by first Name (e.g. "john")
+lastName | string | Search staff by last Name (e.g. "miller")
+specialities | string | Search staff by research pursuits (e.g. "algae")
+correspondent | string | Search correspondents (values: "yes", "no")
+city | string | Search staff by city (e.g. "las vegas")
+state | string | Search staff by state (e.g. "texas")
+country | string | Search staff by country (e.g. "brazil")
+code | string | Search staff by institution code (e.g. "ny")
+sort | string | Sort results (values: "firstName", "lastName")
+limit | number | Specify the number of records to return (e.g. 10)
+dateModified | string | Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
+download| string | Download as CSV File (value: "yes")
 
 ### Sample Request
 
