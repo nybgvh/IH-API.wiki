@@ -72,7 +72,7 @@ organization | string | Search institutions by name (e.g. "new york state museum
 code | string | Search institutions by code (e.g. "ala")
 sort | string | Sort results (values: "organization", "code", "city", "state", "country", "specimenTotal")
 limit | number | Specify the number of records to return (e.g. 50)
-dateModified | string | Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
+dateModified | string | Date of the last modification of the record. (mm/dd/yyyy Format, operators: <, >) (e.g. ">10/6/2015")
 download| string | Download as CSV File (value: "yes")
 
 ### Sample Request
