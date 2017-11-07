@@ -1,12 +1,67 @@
+## Get all Institutions
+
+### Resource URL
+
+/v1/institutions/
+
+### Sample Request
+
+http://sweetgum.nybg.org/science/api/v1/institutions/
+
+## Search for an Institution by code
+
+### Resource URL
+
+/v1/institutions/{code}
+
+### Sample Request
+
+http://sweetgum.nybg.org/science/api/v1/institutions/hk
+
+### Sample Response
+
+```JSON
+{
+	"irn": 123921,
+	"organization": "Agriculture, Fisheries, and Conservation Department",
+	"code": "HK",
+	"division": "",
+	"department": "",
+	"specimenTotal": 42054,
+	"address": {
+		"physicalStreet": "",
+		"physicalCity": "Hong Kong",
+		"physicalState": "Hong Kong",
+		"physicalZipCode": "",
+		"physicalCountry": "People's Republic of China",
+		"postalStreet": "303 Cheung Sha Wan Road, Room 737, Cheung Sha Wan Government Offices",
+		"postalCity": "Kowloon",
+		"postalState": "Hong Kong",
+		"postalZipCode": "",
+		"postalCountry": "People's Republic of China"
+	},
+	"contact": {
+		"phone": "[852] 2150 6900",
+		"email": "herbarium@afcd.gov.hk",
+		"webUrl": "http://www.herbarium.gov.hk/"
+	},
+	"location": {
+		"lat": 22.322702,
+		"lon": 114.18721
+	},
+	"dateModified": "2017-09-12"
+}
+```   
+
+## Search Institutions by record property
+
 Returns a list of institutions matching a search term. 
 
-**Note**: To get all available institutions use http://sweetgum.nybg.org/science/api/v1/institutions
-
-## Resource URL
+### Resource URL
 
 /v1/institutions/search
 
-## Parameters
+### Parameters
 
 Name | Data Type | Required/Optional | Description
 --- | --- | --- | ---
@@ -20,7 +75,7 @@ limit | number | optional |  Specify the number of records to return (e.g. 50)
 dateModified | string | optional |  Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
 download| string | optional |  Download as CSV File (value: "yes")
 
-## Sample Request
+### Sample Request
 
 http://sweetgum.nybg.org/science/api/v1/institutions/search?code=ala
 
@@ -32,7 +87,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?dateModified=>1/30/2
 
 http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&download=yes
 
-## Sample Response
+### Sample Response
 
 ```JSON
 {
@@ -75,7 +130,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 }
 ```   
 
-## Response Values
+### Response Values
 Name | Data Type | Description
 --- | --- | --- 
 irn | number | Unique institution identifier for IH record (e.g. http://sweetgum.nybg.org/science/ih/herbarium_details.php?irn=127029)
