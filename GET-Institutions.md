@@ -63,17 +63,17 @@ Returns a list of institutions matching a search term.
 
 ### Parameters
 
-Name | Data Type | Required/Optional | Description
---- | --- | --- | ---
-city | string | optional | Search institutions by city (e.g. "milwakee")
-state | string | optional | Search institutions by state (e.g. "new york")
-country | string | optional | Search institutions by country (e.g. "india")
-organization | string | optional | Search institutions by name (e.g. "new york state museum")
-code | string | optional |  Search institutions by code (e.g. "ala")
-sort | string | optional |  Sort results (values: "organization", "code", "city", "state", "country", "specimenTotal")
-limit | number | optional |  Specify the number of records to return (e.g. 50)
-dateModified | string | optional |  Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
-download| string | optional |  Download as CSV File (value: "yes")
+Name | Data Type | Description
+--- | --- | ---
+city | string | Search institutions by city (e.g. "milwakee")
+state | string | Search institutions by state (e.g. "new york")
+country | string | Search institutions by country (e.g. "india")
+organization | string | Search institutions by name (e.g. "new york state museum")
+code | string | Search institutions by code (e.g. "ala")
+sort | string | Sort results (values: "organization", "code", "city", "state", "country", "specimenTotal")
+limit | number | Specify the number of records to return (e.g. 50)
+dateModified | string | Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
+download| string | Download as CSV File (value: "yes")
 
 ### Sample Request
 
