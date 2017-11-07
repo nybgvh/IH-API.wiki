@@ -2,11 +2,11 @@
 
 ### Resource URL
 
-/v1/institutions/
+/v1/institutions
 
 ### Sample Request
 
-http://sweetgum.nybg.org/science/api/v1/institutions/
+http://sweetgum.nybg.org/science/api/v1/institutions
 
 ## Search for an Institution by code
 
