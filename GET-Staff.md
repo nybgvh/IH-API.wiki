@@ -8,7 +8,7 @@
 
 http://sweetgum.nybg.org/science/api/v1/staff
 
-### Search Staff by record property
+## Search Staff by record property
 Returns a list of staff matching a search term.
 
 ### Resource URL
