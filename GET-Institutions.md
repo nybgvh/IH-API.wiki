@@ -77,8 +77,6 @@ download| string | Download as CSV File (value: "yes")
 
 ### Sample Request
 
-http://sweetgum.nybg.org/science/api/v1/institutions/search?code=ala
-
 http://sweetgum.nybg.org/science/api/v1/institutions/search?country=u.s.a.&state=new%20york
 
 http://sweetgum.nybg.org/science/api/v1/institutions/search?state=new%20york&limit=10&sort=specimenTotal 
