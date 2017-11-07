@@ -29,7 +29,7 @@ country | string | Search staff by country (e.g. "brazil")
 code | string | Search staff by institution code (e.g. "ny")
 sort | string | Sort results (values: "firstName", "lastName")
 limit | number | Specify the number of records to return (e.g. 10)
-dateModified | string | Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
+dateModified | string | Date of the last modification of the record. (mm/dd/yyyy Format, operators: <, >) (e.g. ">10/6/2015")
 download| string | Download as CSV File (value: "yes")
 
 ### Sample Request
