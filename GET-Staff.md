@@ -1,12 +1,21 @@
+## Get all Staff
+
+### Resource URL
+
+/v1/staff
+
+### Sample Request
+
+http://sweetgum.nybg.org/science/api/v1/staff
+
+### Search Staff by record property
 Returns a list of staff matching a search term.
 
-**Note**: To get all available staff use http://sweetgum.nybg.org/science/api/v1/staff
-
-## Resource URL
+### Resource URL
 
 /v1/staff/search
 
-## Parameters
+### Parameters
 
 Name | Data Type | Required/Optional | Description
 --- | --- | --- | ---
@@ -23,7 +32,7 @@ limit | number | optional |  Specify the number of records to return (e.g. 10)
 dateModified | string | optional |  Date of the last modification of the record. (MM/DD/YYYY Format, operators: <, >) (e.g. ">10/6/2015")
 download| string | optional |  Download as CSV File (value: "yes")
 
-## Sample Request
+### Sample Request
 
 http://sweetgum.nybg.org/science/api/v1/staff/search?lastName=miller&state=Wisconsin
 
@@ -33,7 +42,7 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?country=brazil&dateModified
 
 http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
 
-## Sample Response
+### Sample Response
 
 ```JSON
           {
@@ -70,7 +79,7 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
           }
 ```
 
-## Response Values
+### Response Values
 
 Name | Data Type | Description
 --- | --- | --- 
