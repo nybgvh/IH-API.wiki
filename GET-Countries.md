@@ -1,8 +1,8 @@
 Returns all available countries.
 
-## Resource URL
+### Resource URL
 
 /v1/countries
 
-## Request
+### Request
 http://sweetgum.nybg.org/science/api/v1/countries
