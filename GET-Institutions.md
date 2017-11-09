@@ -198,3 +198,13 @@ Using the API with PHP:
       }
 ```
 
+## R 
+
+Using the API with R:
+
+```r
+      library(jsonlite)
+      url <- "http://sweetgum.nybg.org/science/api/v1/institutions/search?country=india"
+      df <- fromJSON(url)$data
+      df$organization
+```
