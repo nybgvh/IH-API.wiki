@@ -146,3 +146,14 @@ Using the API with PHP:
          echo $staff->firstName . ' ' . $staff->lastName . '<br>';
       }
 ```
+
+## R 
+
+Using the API with R:
+
+```r
+      library(jsonlite)
+      url <- "http://sweetgum.nybg.org/science/api/v1/staff/search?country=bolivia&sort=lastName&limit=10"
+      df <- fromJSON(url)$data
+      paste0(df$firstName," ",df$lastName)
+```
