@@ -83,7 +83,7 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
 
 Name | Data Type | Description
 --- | --- | --- 
-irn | number | Unique person identifier for IH record (e.g. http://sweetgum.nybg.org/science/ih/person_details.php?irn=250479)
+irn | number | Unique person identifier for IH record (e.g. http://sweetgum.nybg.org/science/ih/person-details/?irn=250479)
 code | string | Institution code for this person
 lastName | string | Last name for this person 
 middleName | string | Middle name for this person
