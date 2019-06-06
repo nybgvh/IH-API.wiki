@@ -151,7 +151,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/nearbysearch?lat=40.670898&
 ## Response Values
 Name | Data Type | Description
 --- | --- | --- 
-irn | number | Unique institution identifier for IH record (e.g. http://sweetgum.nybg.org/science/ih/herbarium_details.php?irn=127029)
+irn | number | Unique institution identifier for IH record (e.g. http://sweetgum.nybg.org/science/ih/herbarium-details/?irn=127029)
 organization | string | Name of this institution
 code | string | Unique code for this institution 
 division | string | Division for this institution
