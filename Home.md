@@ -1,4 +1,4 @@
-Welcome to The New York Botanical Index Herbariorum API (Beta). The REST API  provides a simple, robust programmatic interface to read our Index Herbariorum data and build new apps/services. All responses are available in JSON. 
+Welcome to The New York Botanical Index Herbariorum API. The REST API  provides a simple, robust programmatic interface to read our Index Herbariorum data and build new apps/services. All responses are available in JSON. 
 
 For the past three centuries, scientists have documented the earth's plant and fungal diversity through dried reference specimens maintained in collections known as herbaria. There are approximately 3,000 herbaria in the world today, with approximately 12,000 associated curators and biodiversity specialists. Collectively the world's herbaria contain an estimated 350,000,000 specimens that document the earth's vegetation for the past 400 years. Index Herbariorum is a guide to this crucial resource for biodiversity science and conservation.
 
