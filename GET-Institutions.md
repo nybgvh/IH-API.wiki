@@ -142,11 +142,11 @@ Name | Data Type | Description
 --- | --- | ---
 lat | decimal | Required. Latitude of the location you want to search nearby.
 lon | decimal | Required. Longitude of the location you want to search nearby.
-radius | int| Optional. Search radius in miles. By default, radius is 15. Maximum is 50. 
+radius | decimal | Optional. Search radius in miles. By default, radius is 15. Maximum is 50. 
 
 ### Sample Request
 
-http://sweetgum.nybg.org/science/api/v1/institutions/nearbysearch?lat=40.670898&lon=-73.927948&radius=10
+http://sweetgum.nybg.org/science/api/v1/institutions/nearbysearch?lat=40.670898&lon=-73.927948&radius=10.5
 
 ## Response Values
 Name | Data Type | Description
