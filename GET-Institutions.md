@@ -53,7 +53,6 @@ http://sweetgum.nybg.org/science/api/v1/institutions/hk
 		"lat": 22.322702,
 		"lon": 114.18721
 	},
-        ...
 }
 ```   
 
@@ -130,7 +129,6 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 			"lat": 64.858009,
 			"lon": -147.838211
 		},
-                ...
 	    }
 	]
 }
