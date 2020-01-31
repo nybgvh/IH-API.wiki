@@ -186,21 +186,21 @@ location | dict | Location data for this institution
 location.lat | double | Latitude position
 location.lon | double | Longitude position
 collectionsSummary | dict | A summary of total specimens stored in this institution
-collectionsSummary.numAlgae | int | Total number of Algae 
-collectionsSummary.numAlgaeDatabased | int | Total number of Algae databased
-collectionsSummary.numAlgaeImaged | int | Total number of Algae imaged
-collectionsSummary.numBryos | int | Total number of Bryophytes
-collectionsSummary.numBryosDatabased | int | Total number of Bryophytes databased
-collectionsSummary.numBryosImaged | int | Total number of Bryophytes imaged 
-collectionsSummary.numFungi | int | Total number of Fungi/Lichens
-collectionsSummary.numFungiDatabased | int | Total number of Fungi/Lichens databased
-collectionsSummary.numFungiImaged | int | Total number of Fungi/Lichens imaged 
-collectionsSummary.numPteridos | int | Total number of Pteridophytes
-collectionsSummary.numPteridosDatabased | int | Total number of Pteridophytes databased
-collectionsSummary.numPteridosImaged | int | Total number of Pteridophytes imaged
-collectionsSummary.numSeedPl | int | Total number of Seed Plants
-collectionsSummary.numSeedPlDatabased | int | Total number of Seed Plants databased
-collectionsSummary.numSeedPlImaged | int | Total number of Seed Plants imaged 
+collectionsSummary.numAlgae | number | Total number of Algae 
+collectionsSummary.numAlgaeDatabased | number | Total number of Algae databased
+collectionsSummary.numAlgaeImaged | number | Total number of Algae imaged
+collectionsSummary.numBryos | number | Total number of Bryophytes
+collectionsSummary.numBryosDatabased | number | Total number of Bryophytes databased
+collectionsSummary.numBryosImaged | number | Total number of Bryophytes imaged 
+collectionsSummary.numFungi | number | Total number of Fungi/Lichens
+collectionsSummary.numFungiDatabased | number | Total number of Fungi/Lichens databased
+collectionsSummary.numFungiImaged | number | Total number of Fungi/Lichens imaged 
+collectionsSummary.numPteridos | number | Total number of Pteridophytes
+collectionsSummary.numPteridosDatabased | number | Total number of Pteridophytes databased
+collectionsSummary.numPteridosImaged | number | Total number of Pteridophytes imaged
+collectionsSummary.numSeedPl | number | Total number of Seed Plants
+collectionsSummary.numSeedPlDatabased | number | Total number of Seed Plants databased
+collectionsSummary.numSeedPlImaged | number | Total number of Seed Plants imaged 
 incorporatedHerbaria | array | List of incorporated herbaria
 importantCollectors | array | List of important collectors
 notes | string | Notes about this institution
