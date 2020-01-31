@@ -183,8 +183,8 @@ contact.phone | string | Phone number for this institution
 contact.email | string | Email for this institution 
 contact.webUrl | string | URL for this institution page 
 location | dict | Location data for this institution
-location.lat | double | Latitude position
-location.lon | double | Longitude position
+location.lat | decimal | Latitude position
+location.lon | decimal | Longitude position
 collectionsSummary | dict | A summary of total specimens stored in this institution
 collectionsSummary.numAlgae | number | Total number of Algae 
 collectionsSummary.numAlgaeDatabased | number | Total number of Algae databased
@@ -205,6 +205,7 @@ incorporatedHerbaria | array | List of incorporated herbaria
 importantCollectors | array | List of important collectors
 notes | string | Notes about this institution
 dateModified | string | Date of the last modification of the record 
+distance | decimal | Distance in miles within a specified area (nearby search)
 
 ## Javascript
 
