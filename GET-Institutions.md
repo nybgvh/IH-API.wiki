@@ -101,6 +101,10 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 		"division": "",
 		"department": "",
 		"specimenTotal": 200000,
+                "currentStatus": "Active",
+                "dateFounded": "1962",
+                "taxonomicCoverage": "Vascular plants, lichens, bryophytes, and marine algae of Alaska",
+                "geography": "Circumpolar north; Siberia and Russian Far East",
 		"address": {
 			"physicalStreet": "",
 			"physicalCity": "Fairbanks",
@@ -110,7 +114,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 			"postalStreet": "P.O. Box 756960, 1962 Yukon Drive",
 			"postalCity": "Fairbanks",
 			"postalState": "Alaska",
-			"postalZipCode": "",
+			"postalZipCode": "99775-6960",
 			"postalCountry": "U.S.A."
 		},
 		"contact": {
@@ -121,8 +125,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 		"location": {
 			"lat": 64.858009,
 			"lon": -147.838211
-		},
-		"dateModified": "2017-09-13"
+		}
 	    }
 	]
 }
