@@ -28,6 +28,10 @@ http://sweetgum.nybg.org/science/api/v1/institutions/hk
 	"division": "",
 	"department": "",
 	"specimenTotal": 42054,
+        "currentStatus": "Active",
+        "dateFounded": "1878",
+        "taxonomicCoverage": "",
+        "geography": "Hong Kong and surrounding areas",
 	"address": {
 		"physicalStreet": "",
 		"physicalCity": "Hong Kong",
@@ -48,8 +52,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/hk
 	"location": {
 		"lat": 22.322702,
 		"lon": 114.18721
-	},
-	"dateModified": "2017-09-12"
+	}
 }
 ```   
 
