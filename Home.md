@@ -6,4 +6,4 @@ The Index Herbariorum (IH) entry for an herbarium includes its physical location
 
 If you have any questions, please feel free to contact Joel Ramirez via email at jramirez@nybg.org
 
-*IH API data is refreshed monthly and made available on beginning of every month
+*IH API data is refreshed weekly
