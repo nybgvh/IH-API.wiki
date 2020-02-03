@@ -201,8 +201,8 @@ collectionsSummary.numPteridosImaged | number | Total number of Pteridophytes im
 collectionsSummary.numSeedPl | number | Total number of Seed Plants
 collectionsSummary.numSeedPlDatabased | number | Total number of Seed Plants databased
 collectionsSummary.numSeedPlImaged | number | Total number of Seed Plants imaged 
-incorporatedHerbaria | array | List of incorporated herbaria
-importantCollectors | array | List of important collectors
+incorporatedHerbaria | string[] | List of incorporated herbaria
+importantCollectors | string[] | List of important collectors
 notes | string | Notes about this institution
 dateModified | string | Date of the last modification of the record 
 distance | decimal | Distance in miles within a specified area (nearby search)
