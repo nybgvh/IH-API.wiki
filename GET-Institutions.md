@@ -27,6 +27,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/hk
 	"code": "HK",
 	"division": "",
 	"department": "",
+        "cites": "",
 	"specimenTotal": 42054,
         "currentStatus": "Active",
         "dateFounded": "1878",
