@@ -104,6 +104,7 @@ http://sweetgum.nybg.org/science/api/v1/institutions/search?state=california&dow
 		"code": "ALA",
 		"division": "",
 		"department": "",
+                "cites": "US 130",
 		"specimenTotal": 200000,
                 "currentStatus": "Active",
                 "dateFounded": "1962",
