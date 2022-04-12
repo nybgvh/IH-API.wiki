@@ -164,6 +164,7 @@ organization | string | Name of this institution
 code | string | Unique code for this institution 
 division | string | Division for this institution
 department | string | Department for this institution
+cites | string | CITES for this institution
 specimenTotal | string | Total specimens for this institution
 currentStatus | string | Current status for this institution
 dateFounded | string | Date founded for this institution
