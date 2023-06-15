@@ -19,6 +19,7 @@ Returns a list of staff matching a search term.
 
 Name | Data Type | Description
 --- | --- | ---
+irn | number | Search staff by unique identifier (e.g. 134209)
 firstName | string | Search staff by first Name (e.g. "john")
 lastName | string | Search staff by last Name (e.g. "miller")
 specialities | string | Search staff by research pursuits (e.g. "algae")
