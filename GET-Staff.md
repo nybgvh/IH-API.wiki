@@ -60,6 +60,7 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
                       "birthDate": "",
                       "correspondent": "No",
                       "position": "",
+                      "currentStatus": "Active",
                       "specialities": "Flora of New Mexico\nthreatened and endangered species",
                       "address": {
                              "street": "",
@@ -91,6 +92,7 @@ firstName | string | First name for this person
 birthDate | string | Year of birth for this person
 correspondent | string | Whether person is correspondent of institution
 position | string | Position for this person
+currentStatus | String | Current status of person
 specialities | string | Research pursuits for this person
 address | dict | Address data for this person
 address.street | string | Street address for this person
