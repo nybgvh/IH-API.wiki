@@ -8,6 +8,16 @@
 
 http://sweetgum.nybg.org/science/api/v1/staff
 
+## Search staff by irn
+
+### Resource URL
+
+/v1/staff/{irn}
+
+### Sample Request
+
+https://sweetgum.nybg.org/science/api/v1/staff/134209
+
 ## Search Staff by record property
 Returns a list of staff matching a search term.
 
