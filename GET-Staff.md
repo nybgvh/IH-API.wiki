@@ -73,6 +73,7 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
                       "position": "",
                       "currentStatus": "Active",
                       "specialities": "Flora of New Mexico\nthreatened and endangered species",
+                      "roles": "",
                       "address": {
                              "street": "",
                              "city": "Albuquerque",
@@ -83,8 +84,10 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
                        "contact": {
                              "phone": "",
                              "fax": "",
-                             "email": ""
+                             "email": "",
+                             "website": ""
                        },
+                       "notes": "",
                        "dateModified": "2017-09-12"
                     }
                 ]
@@ -105,6 +108,7 @@ correspondent | string | Whether person is correspondent of institution
 position | string | Position for this person
 currentStatus | String | Current status of person
 specialities | string | Research pursuits for this person
+roles | string | Roles for this person
 address | dict | Address data for this person
 address.street | string | Street address for this person
 address.city | string | City for this person
@@ -115,6 +119,8 @@ contact | dict | Contact data for this person
 contact.phone | string | Phone number for this person
 contact.fax | string | Fax number for this person
 contact.email | string | Email for this person
+contact.website | string | Website for this person
+notes | string| Notes about this person
 dateModified | string | Date of the last modification of the record 
         
 
