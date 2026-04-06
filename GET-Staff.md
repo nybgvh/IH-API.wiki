@@ -68,7 +68,9 @@ http://sweetgum.nybg.org/science/api/v1/staff/search?city=beijing&download=yes
                       "lastName": "Tonne",
                       "middleName": "C.",
                       "firstName": "Phil",
+                      "salutation": "",
                       "birthDate": "",
+                      "orcid": "",
                       "correspondent": "No",
                       "position": "",
                       "currentStatus": "Active",
@@ -103,7 +105,9 @@ code | string | Institution code for this person
 lastName | string | Last name for this person 
 middleName | string | Middle name for this person
 firstName | string | First name for this person
+salutation | string| Preferred professional or personal title for correspondence
 birthDate | string | Year of birth for this person
+orcid | string | ORCID identifier
 correspondent | string | Whether person is correspondent of institution
 position | string | Position for this person
 currentStatus | String | Current status of person
